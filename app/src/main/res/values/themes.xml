@@ -1,0 +1,8 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.LabDrawer_s74405" parent="Theme.Material3.DayNight.NoActionBar">
+    </style>
+
+    <style name="Theme.LabDrawer_s74405" parent="Base.Theme.LabDrawer_s74405" />
+
+</resources>
